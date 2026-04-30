@@ -57,6 +57,7 @@ Thumbs.db
 *.pb
 *.onnx
 *.ort
+*.safetensors
 
 # Dependencies lock files
 poetry.lock
